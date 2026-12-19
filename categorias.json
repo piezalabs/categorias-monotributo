@@ -1,0 +1,76 @@
+{
+  "vigencia_desde": "2026-08-01",
+  "proxima_actualizacion": "2027-02",
+  "moneda": "ARS",
+  "fuente": "https://www.arca.gob.ar/monotributo/categorias.asp",
+  "verificado": "2026-11-28",
+  "calculadora": "https://monotributo.piezalabs.com/",
+  "categorias": [
+    {
+      "categoria": "A",
+      "ingresos_brutos_anuales_max": 12009410.45,
+      "cuota_mensual_servicios": 49527.18,
+      "cuota_mensual_venta_de_cosas_muebles": 49527.18
+    },
+    {
+      "categoria": "B",
+      "ingresos_brutos_anuales_max": 17595182.74,
+      "cuota_mensual_servicios": 56379.08,
+      "cuota_mensual_venta_de_cosas_muebles": 56379.08
+    },
+    {
+      "categoria": "C",
+      "ingresos_brutos_anuales_max": 24670494.31,
+      "cuota_mensual_servicios": 66020.12,
+      "cuota_mensual_venta_de_cosas_muebles": 64530.58
+    },
+    {
+      "categoria": "D",
+      "ingresos_brutos_anuales_max": 30628651.43,
+      "cuota_mensual_servicios": 84612.93,
+      "cuota_mensual_venta_de_cosas_muebles": 82564.81
+    },
+    {
+      "categoria": "E",
+      "ingresos_brutos_anuales_max": 36028231.33,
+      "cuota_mensual_servicios": 119811.45,
+      "cuota_mensual_venta_de_cosas_muebles": 108267.51
+    },
+    {
+      "categoria": "F",
+      "ingresos_brutos_anuales_max": 45151659.41,
+      "cuota_mensual_servicios": 150784.21,
+      "cuota_mensual_venta_de_cosas_muebles": 129930.65
+    },
+    {
+      "categoria": "G",
+      "ingresos_brutos_anuales_max": 53995798.87,
+      "cuota_mensual_servicios": 230312.94,
+      "cuota_mensual_venta_de_cosas_muebles": 158815.05
+    },
+    {
+      "categoria": "H",
+      "ingresos_brutos_anuales_max": 81924660.37,
+      "cuota_mensual_servicios": 522706.68,
+      "cuota_mensual_venta_de_cosas_muebles": 317895.01
+    },
+    {
+      "categoria": "I",
+      "ingresos_brutos_anuales_max": 91699761.9,
+      "cuota_mensual_servicios": 963747.86,
+      "cuota_mensual_venta_de_cosas_muebles": 474992.78
+    },
+    {
+      "categoria": "J",
+      "ingresos_brutos_anuales_max": 105012519.2,
+      "cuota_mensual_servicios": 1167299.76,
+      "cuota_mensual_venta_de_cosas_muebles": 580793.69
+    },
+    {
+      "categoria": "K",
+      "ingresos_brutos_anuales_max": 126610838.75,
+      "cuota_mensual_servicios": 1614446.04,
+      "cuota_mensual_venta_de_cosas_muebles": 702103.24
+    }
+  ]
+}
